@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Online Food Ordering Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.foodorder.listeners.TestListener"/>
+    </listeners>
+    <test name="SauceDemo UI Regression Tests">
+        <classes>
+            <class name="com.foodorder.tests.LoginTests"/>
+            <class name="com.foodorder.tests.CartTests"/>
+            <class name="com.foodorder.tests.CheckoutTests"/>
+        </classes>
+    </test>
+</suite>
